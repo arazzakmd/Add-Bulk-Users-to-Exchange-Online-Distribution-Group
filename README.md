@@ -5,6 +5,7 @@ This document provides two PowerShell methods for adding multiple users to an Ex
 
 
 METHOD 1 - POWERSHELL SCRIPT
+-----------------------------
 
 
 File Name:
